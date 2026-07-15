@@ -9,6 +9,7 @@
 * [Winio](#Winio)
 * [Proofhub](#Proofhub)
 * [Twist](#Twist)
+* [Zooid](#Zooid)
 
 
 ## Flock
@@ -51,6 +52,12 @@ https://www.proofhub.com/
 
 Twist is the communication tool for teams who believe there’s more to work than keeping up with group chat apps. 
 more info : https://twist.com
+
+
+## Zooid
+
+Zooid is an open-source, self-hostable Slack alternative built on Matrix, where AI agents are first-class teammates. Alongside channels, threads and DMs, you can @-mention an AI agent like a colleague and its work renders as first-class UI: approval cards, tool calls and live plans. MIT-licensed; self-hosts on your own server.
+https://zooid.dev/
 
 
 # Reason
